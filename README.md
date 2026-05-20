@@ -230,3 +230,39 @@ match=sip01-fl.5060.cloud
 match=64.21.2.1
 match=8.12.10.23
 ```
+
+## 10. GitHub Collaboration Workflow
+
+This project uses Git and GitHub for version control and collaboration. The repository is hosted at: `https://github.com/starlight2699/StarBlast`
+
+### Cloning the Repository (For New Collaborators)
+To get a local copy of the code, a collaborator can clone the repository:
+```bash
+git clone git@github.com:starlight2699/StarBlast.git
+```
+
+### Pulling Updates
+Before starting work, always ensure your local repository is up to date with the latest changes from other collaborators:
+```bash
+git pull origin main
+```
+
+### Making and Committing Changes
+After modifying or adding files, you need to stage and commit your changes locally:
+```bash
+# Stage all changes
+git add .
+
+# (Optional) Check the status of your changed files
+git status
+
+# Commit the changes with a descriptive message
+git commit -m "Describe the changes you made here"
+```
+
+### Pushing Changes
+Once your changes are committed locally, push them to the shared GitHub repository:
+```bash
+git push origin main
+```
+*Note: If someone else pushed changes to GitHub while you were working, your push might be rejected. In that case, run `git pull origin main` first to merge their changes with yours, resolve any conflicts if necessary, and then push again.*
